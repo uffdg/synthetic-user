@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Synthetic User</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #f6f7f9;
+        color: #172033;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px 18px;
+      }
+
+      main {
+        width: min(680px, 100%);
+        background: #ffffff;
+        border: 1px solid #e2e6ee;
+        border-radius: 8px;
+        padding: 40px;
+        box-shadow: 0 18px 50px rgba(28, 38, 61, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(34px, 7vw, 58px);
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      p {
+        margin: 0;
+        color: #4d5b72;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 16px;
+        border-radius: 6px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .primary {
+        background: #172033;
+        color: #ffffff;
+      }
+
+      .secondary {
+        border: 1px solid #cbd3df;
+        color: #172033;
+      }
+
+      .note {
+        margin-top: 24px;
+        padding-top: 24px;
+        border-top: 1px solid #e2e6ee;
+        font-size: 14px;
+        color: #6b7689;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Synthetic User</h1>
+      <p>
+        A Next.js app for creating synthetic personas and running usability-testing sessions.
+        The source code is public on GitHub.
+      </p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/uffdg/synthetic-user">View on GitHub</a>
+        <a class="secondary" href="https://github.com/uffdg/synthetic-user#readme">Project docs</a>
+      </div>
+      <p class="note">
+        The full application uses Supabase, Anthropic, and Next.js API routes, so it needs a server-capable host.
+        GitHub Pages is static-only.
+      </p>
+    </main>
+  </body>
+</html>
